@@ -773,7 +773,7 @@ _Useful libraries or tools that don't fit in the categories above._
 _Libraries for working with human languages._
 
 - General
-  - [gensim](https://github.com/RaRe-Technologies/gensim) - Topic Modeling for Humans.
+  - [gensim](https://github.com/RaRe-Technologies/gensim) - Topic Modeling for Humans
   - [langid.py](https://github.com/saffsd/langid.py) - Stand-alone language identification system.
   - [nltk](https://www.nltk.org/) - A leading platform for building Python programs to work with human language data.
   - [pattern](https://github.com/clips/pattern) - A web mining module.
